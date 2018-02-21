@@ -8,55 +8,55 @@ I always recommend to read all from top to bottom. But If you are in a hurry: Se
 What is SIMON?
 --------------
 
-SIMON is a dual licensed Javaâ„¢ API, that performs the object-oriented equivalent of [remote procedure call](http://en.wikipedia.org/wiki/Remote_Procedure_Call). With SIMON you are able to use Java objects, which are located in another [JVM](http://en.wikipedia.org/wiki/JVM) on the current machine, on another machine in the local network or even on a servermachine somewhere on the internet.
+SIMON is a dual licensed Java(tm) API, that performs the object-oriented equivalent of [remote procedure call](http://en.wikipedia.org/wiki/Remote_Procedure_Call). With SIMON you are able to use Java objects, which are located in another [JVM](http://en.wikipedia.org/wiki/JVM) on the current machine, on another machine in the local network or even on a servermachine somewhere on the internet.
 
 Who uses SIMON?
 ---------------
 
 -   GLP systems GmbH, http://systems.glp-med.com
 -   Archimedon Software und Consulting GmbH & Co. KG, http://www.archimedon.de
--   Advolux GmbH, http://www.advolux.de
+-   Advolux GmbH, http://www.advolux.de <br/>
     &gt; Wir entwickeln eine plattformunabhängige Kanzleisoftware für Rechtanwälte. Um die Performance im Netzwerk zu erhöhen haben wir alle clientseitigen Zugriffe über ein Interface abgekoppelt und einen ApplicationServer entwickelt, der einen Teil der Geschäftslogik auf dem Server belässt (dafür benötigen wir SIMON).
 -   [Hochschule Bremen](http://hs-bremen.de), Medieninformatik, Projekt "Minerva", http://code.google.com/p/minerva-game/
     -   Weitere Links:
         -   [Slides](https://docs.google.com/present/view?id=af8qnkj44t9p_149ckjh2cd3&pli=1)
-        -   usea - unbelievable simon example application: http://code.google.com/p/usea/
+        -   usea - unbelievable simon example application: http://code.google.com/p/usea/ <br/>
             &gt; ... In einem ersten Schritt haben wir eine so genannte HotSeat-Version implementiert, welche das Spielen an einem Rechner ermöglichte. Für die spätere Client-/Server-Trennung haben wir einige Testszenarien mit RMI entwickelt, die wir allerdings frustriert verwerfen mussten. Mit SIMON war das anders! Wir haben innerhalb von einer halben Stunde einen Prototypen entwickelt, an welchem wir die SIMON-API kennenlernen und im Anschluss diese Erfahrung in das eigentliche Projekt übernehmen konnten. Mit Hilfe von SIMON war es uns möglich die gesamte Client-/Server-Trennung des Spiels innerhalb von zwei Tagen umzusetzen.
--   siebnich.com - it.competence!, http://www.i-pex.de
+-   siebnich.com - it.competence!, http://www.i-pex.de<br/>
     &gt; Wir haben die Kommunikation unserer Client - Komponenten mit den Servern von RMI zu SIMON portiert um damit die vielen Probleme, die beim Einsatz von RMI bei NAT, insbesondere Client - Callbacks, entstehen zu umgehen. Die Migration war innerhalb kurzer Zeit problemlos abgeschlossen.
 -   BIT-ON GmbH, http://www.bit-on.de
 -   htw - Hochschule für Technik und Wirtschaft Berlin (University of Applied Sciences), http://www.htw-berlin.de/
     -   Real-time Grid Computing: Recent Results on a Pilot Job Approach, http://www.desy.de/dvsem/WS1011/hessling\_talk.pdf
 -   D. Küppers, Gelsenkirchen
 -   IT-Concepts GmbH, http://www.it-concepts.biz
--   M.-E. Baumgärtner
-    &gt; Wollte einfach mal sagen, dass dein Projekt genial ist !
-    &gt;Nachdem ich einige Zeit in das Entwickeln eines RMI Programms gesteckt habe musste ich feststellen das RMI einfach nicht in der Lage ist mit Rechnern hinter einem Router zu kommunizieren. Bzw. es nur über Umwege halbwegs lauffähig wird.
-    &gt;Dein Projekt hat sozusagen meins gerettet :-)
-    &gt;Und das ganze hat nicht mal 20 min gedauert von RMI nach SIMON zu porten, echt klasse!
-    &gt;Danke !
+-   M.-E. Baumgärtner<br/>
+    &gt; Wollte einfach mal sagen, dass dein Projekt genial ist !<br/>
+    &gt;Nachdem ich einige Zeit in das Entwickeln eines RMI Programms gesteckt habe musste ich feststellen das RMI einfach <br/>nicht in der Lage ist mit Rechnern hinter einem Router zu kommunizieren. Bzw. es nur über Umwege halbwegs lauffähig wird.
+    &gt;Dein Projekt hat sozusagen meins gerettet :-)<br/>
+    &gt;Und das ganze hat nicht mal 20 min gedauert von RMI nach SIMON zu porten, echt klasse!<br/>
+    &gt;Danke !<br/>
 -   Brendel Consulting, D-48712 Gescher, http://www.brendel-consulting.de
--   M. Hertrampf, DHBW Mannheim, http://code.google.com/a/eclipselabs.org/p/mediacenter/
+-   M. Hertrampf, DHBW Mannheim, http://code.google.com/a/eclipselabs.org/p/mediacenter/<br/>
     &gt; Im Projekt eines Medien-Centers übernahm SIMON mit Bravour die bidrektionale Client-Server-Kommunikation (auch über das Internet) und den schnellen Datei-Transfer. Ein besonderer Pluspunkt bei der Nutzung der SIMON-API war der tolle Support. Durch den eingebauten Thread-Pool war die Handhabung mehrerer Clients völlig von der Applikationslogik entkoppelt.
 -   Layertec GmbH, D-99441 Mellingen, http://www.layertec.de
 -   Landesbank Baden-Württemberg, IT FM Solutions, D-70173 Stuttgart, http://www.lbbw.de
--   R2U-Systems, D-61137 Schöneck, http://www.r2u-systems.de
-    &gt; ... auch wir möchten uns bedanken für das großartige Projekt SIMON.
-    &gt;
-    &gt; Projekt Einsatz Nr. 1)
-    &gt; Für einen Großkunden im Bereich Fahrzeugmarkt, wird SIMON als Ãœbertragungsprotokoll zwischen mehreren Client Systemen und dem Mainframe eingesetzt. Alle Fahrzeug Anfragen werden von den Clients an den Master-Server propagiert, bis jetzt ohne Ausfall.
-    &gt;
-    &gt; Projekt Einsatz Nr. 2)
-    &gt; Im zweiten Projekt verwenden wir SIMON in unserer eigenen Applikation. Um unseren Kunden und dessen Anforderungen an ein individuelles Java-basierendes Webhosting gerecht werden zu können, wurde ein auf SIMON basierendes Transaktionsgesteuertes Verwaltungssystem für das eigens entwickelte Hosting-Projekt entwickelt.
-    &gt;
-    &gt; Die Applikation schafft dank SIMON tausende Jobs in wenigen Sekunden, die Konfiguration und somit die Sicherstellung zur Einhaltung unserer Security Policy wurde Dank SIMON mehr als vereinfacht. SSL konnte anhand der Beispiele schnell umgesetzt werden, dadurch verhalf SIMON uns auf die wesentlichen Dinge in der Entwicklung zu konzentrieren.
-    &gt;
-    &gt; Wir können nur sagen, weiter so!
+-   R2U-Systems, D-61137 Schöneck, http://www.r2u-systems.de<br/>
+    &gt; ... auch wir möchten uns bedanken für das großartige Projekt SIMON.<br/>
+    &gt;<br/>
+    &gt; Projekt Einsatz Nr. 1)<br/>
+    &gt; Für einen Großkunden im Bereich Fahrzeugmarkt, wird SIMON als Ãœbertragungsprotokoll zwischen mehreren Client Systemen und dem Mainframe eingesetzt. Alle Fahrzeug Anfragen werden von den Clients an den Master-Server propagiert, bis jetzt ohne Ausfall.<br/>
+    &gt;<br/>
+    &gt; Projekt Einsatz Nr. 2)<br/>
+    &gt; Im zweiten Projekt verwenden wir SIMON in unserer eigenen Applikation. Um unseren Kunden und dessen Anforderungen an ein individuelles Java-basierendes Webhosting gerecht werden zu können, wurde ein auf SIMON basierendes Transaktionsgesteuertes Verwaltungssystem für das eigens entwickelte Hosting-Projekt entwickelt.<br/>
+    &gt;<br/>
+    &gt; Die Applikation schafft dank SIMON tausende Jobs in wenigen Sekunden, die Konfiguration und somit die Sicherstellung zur Einhaltung unserer Security Policy wurde Dank SIMON mehr als vereinfacht. SSL konnte anhand der Beispiele schnell umgesetzt werden, dadurch verhalf SIMON uns auf die wesentlichen Dinge in der Entwicklung zu konzentrieren.<br/>
+    &gt;<br/>
+    &gt; Wir können nur sagen, weiter so!<br/>
 -   inFLOWmation, D-70372 Stuttgart, http://www.inflowmation.de
--   Burnaby BC Consulting, Burnaby BC, Canada, http://www.scws.ca
+-   Burnaby BC Consulting, Burnaby BC, Canada, http://www.scws.ca<br/>
     &gt; I am going to use it as an RMI replacement in an existing project. A client server CRUD app.
 -   HAUK & SASKO Ingenieurgesellschaft mbH, D-70567 Stuttgart, http://www.hauk-sasko.de
--   Heim & Haus Produktion und Vertrieb GmbH, D-47169 Duisburg, http://www.heimhaus.de
+-   Heim & Haus Produktion und Vertrieb GmbH, D-47169 Duisburg, http://www.heimhaus.de<br/>
     &gt; Einsatz im firmeneigenen ERP System
 -   GEW Technologies, Pretoria, South-Africa, http://www.gew.co.za/
 
@@ -104,7 +104,7 @@ SIMON solves most of the issues RMI users complain about. Here is a comparison t
 
 As already mentioned above, RMI has problems in modern applications that communicate not only via LAN, but also via internet. On the internet we have obstacles like firewalls and routers. And it turned out that RMI has problems with that. Let me explain why. Have at look at the following figure:
 
-![RMII vs SIMON 1](doc/1_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 1")
+![RMI vs SIMON 1](doc/1_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 1")
 
 As you can see, RMI uses more than one connection to call methods on both sides. The bad thing is that RMI by default opens an anonymous port on the client side which is used by the server to call methods on the client. With a [Custom Socket Factory](http://docs.oracle.com/javase/1.4.2/docs/guide/rmi/socketfactory/index.html) you can specify a port for this kind of callbacks. But then you still have the problem that the server's outgoing connection must pass the client's firewall or router.
 
@@ -115,7 +115,7 @@ This works, but is also not a simple and good solution. You need to have additio
 
 So let's have a look at how SIMON works:
 
-![RMII vs SIMON 2](doc/2_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 2")
+![RMI vs SIMON 2](doc/2_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 2")
 
 There is only one connection between client and server which is established by the client. It is used for bi-directional method calling. You only have to allow the SIMON server port on the server's firewall or enable portforwarding on the server's router. That's all.
 
@@ -139,7 +139,7 @@ Performance
 * Servermachine: Intel Core i7 4x2,8Ghz, 8GB RAM, Windows 7 Ultimate 64bit
 * One single clientmachine: Intel Core2Duo 2x2,13Ghz, 4GB RAM, Ubuntu 10.10 AMD64
 * 100Mbit network via SOHO desktop-switch
-* Server provides simple remote object with method:
+* Server provides simple remote object with method:<br/>
   ```public void testMethod1(String aString, int aInt);```
 * One testclient instance runs 50 threads, each calling testMethod1 with arguments `"aString"` and `Integer.MAX_VALUE` as fast as possible (forever-loop, no extra delay). SIMON is configured for cached thread pool
 * Server implementation simply discards the method arguments and returns
@@ -190,8 +190,8 @@ Performance
 * Servermachine: Intel Core i7 4x2,8Ghz, 8GB RAM, Windows 7 Ultimate 64bit
 * 4 different client machines, running multiple testclient instances. In total, there are 13 testclient instances connected to server.
 * 100Mbit network via multiple switches (SOHO desktop-switchs + managed cisco switches)
-* Server provides simple remote object with method:
-** ```public void testMethod1(String aString, int aInt);```
+* Server provides simple remote object with method:<br/>
+```public void testMethod1(String aString, int aInt);```
 * Each testclient instance runs 50 threads, each calling testMethod1 with arguments `"aString"` and `Integer.MAX_VALUE` as fast as possible (forever-loop, no extra delay). So in total we have 650 (!!!) threads (13\*50) distributed over 4 machines calling methods on the server. **SIMON is configured for thread pool with 10 worker threads**
 * Server implementation simply discards the method arguments and returns
 
