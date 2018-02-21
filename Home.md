@@ -228,8 +228,8 @@ SIMON is dual-licensed and offers licenses for two distinct purposes - closed so
 
 If you want to use the GPL version, you'll have to put your own program under the GPL as well. This means you'll also have to release your source code along with your binary version, which may in turn be altered and re-released. If you choose the Commercial License instead, you're allowed to release your software without making the source public.
 
-* \[\[LCL\_root1de\_010|root1.de Library Commercial License 1.0 (2012/01/17)\]\]
-* \[\[license\_gplv3|GPL v3 Open Source License\]\]
+* [GPL v3 Open Source License](https://github.com/root1-dot-de/simon/blob/master/license.txt)
+* [root1.de Library Commercial License 1.0 (2012/01/17)](https://github.com/root1-dot-de/simon/blob/master/root1-license.txt)
 
 If you go for the GPL license, I would be glad about an donation: ![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif):https://www.paypal.com/cgi-bin/webscr?cmd=\_s-xclick&hosted\_button\_id=QX7ZYQEADWK5Q
 
@@ -270,12 +270,7 @@ Get SIMON
 
 ### Sourcecode
 
-Access the source code repository for this project in one of following ways:
-
-* [Browse source code online](http://dev.root1.de/projects/simon/repository) to view this project's directory structure and files.
-* Check out source code with a Subversion client using the following *svn* command. <code>svn checkout http://svn.root1.de/svn/simon/trunk simon</code>
-
-If you are new to Subversion, you may want to visit the [Subversion Project website](http://subversion.tigris.org) and read [Version Control with Subversion](http://svnbook.red-bean.com).
+Access the source code repository directly on github or check out the git repository.
 
 ### Compile from Source
 
@@ -289,7 +284,7 @@ If you don't want to build SIMON yourself you can download pre-compiled binaries
 
 Visit this link for downloading latest release:
 
-Direct Download: http://dev.root1.de/projects/list\_files/simon
+Direct Download: https://github.com/root1-dot-de/simon/releases
 Maven Repository: http://maven.root1.de/repository/releases/
 
 **Snapshot**
@@ -349,8 +344,8 @@ It contains a ready to use Maven SIMON sample project, containing several sample
 Outdated licenses
 -----------------
 
-* [root1.de Commercial License Version 1.0 (2009/06/15)](https://github.com/root1-dot-de/simon/blob/master/license.txt)
-* [root1.de Commercial License Version 1.1 (2011/01/26)](https://github.com/root1-dot-de/simon/blob/master/root1-license.txt)
+* root1.de Commercial License Version 1.0 (2009/06/15)
+* root1.de Commercial License Version 1.1 (2011/01/26)
 
 History
 -------
