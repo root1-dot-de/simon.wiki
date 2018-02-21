@@ -3,7 +3,7 @@ Welcome to SIMON
 
 Welcome to the SIMON developer wiki. Here you will find all important information and files to get your project - powered by SIMON - running.
 
-I always recommend to read all from top to bottom. But If you are in a hurry: Select the topic you're interested in from the *table of contents* on the top right.
+I always recommend to read all from top to bottom. 
 
 What is SIMON?
 --------------
@@ -104,7 +104,7 @@ SIMON solves most of the issues RMI users complain about. Here is a comparison t
 
 As already mentioned above, RMI has problems in modern applications that communicate not only via LAN, but also via internet. On the internet we have obstacles like firewalls and routers. And it turned out that RMI has problems with that. Let me explain why. Have at look at the following figure:
 
-![RMI vs SIMON 1](doc/1_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 1")
+[[https://github.com/root1-dot-de/simon/blob/master/doc/1_rmi_vs_simon_schema.png|alt=RMI vs SIMON 1]] 
 
 As you can see, RMI uses more than one connection to call methods on both sides. The bad thing is that RMI by default opens an anonymous port on the client side which is used by the server to call methods on the client. With a [Custom Socket Factory](http://docs.oracle.com/javase/1.4.2/docs/guide/rmi/socketfactory/index.html) you can specify a port for this kind of callbacks. But then you still have the problem that the server's outgoing connection must pass the client's firewall or router.
 
@@ -115,7 +115,7 @@ This works, but is also not a simple and good solution. You need to have additio
 
 So let's have a look at how SIMON works:
 
-![RMI vs SIMON 2](doc/2_rmi_vs_simon_schema%5B1%5D.png?raw=true "RMI vs SIMON 2")
+[[https://github.com/root1-dot-de/simon/blob/master/doc/2_rmi_vs_simon_schema.png|alt=RMI vs SIMON 2]] 
 
 There is only one connection between client and server which is established by the client. It is used for bi-directional method calling. You only have to allow the SIMON server port on the server's firewall or enable portforwarding on the server's router. That's all.
 
@@ -169,14 +169,14 @@ Performance
 ```public void testMethod1(String aString, int aInt);```<br/>
 ```public Object testMethod2(ArrayList<Object> aList);```<br/>
 ```public boolean testMethod3(byte[] aByteArray);```
-* Each testclient instance runs 50 threads, each calling one testmethod after another with 1sec delay -&gt; should result in ~50 invocations per second per instance. As we have 20 instances this must result in 1000 invocations per second on server.
-** testMethod1 with arguments ```aString``` and ```Integer.MAX_VALUE```
-** testMethod2 with a list of 100 POJOs containing an integer value, a String with length=3 and a long value
-** testMethod3 with a byte array with 512 bytes
-* Serverimplementation:
-** testMethod1: discard arguments and simply returns
-** testMethod2: return the first item in the list provided by client
-** testMethod3: return true if argument is not null and size&gt;0, otherwise return false
+* Each testclient instance runs 50 threads, each calling one testmethod after another with 1sec delay -&gt; should result in ~50 invocations per second per instance. As we have 20 instances this must result in 1000 invocations per second on server.<br/>
+testMethod1 with arguments ```aString``` and ```Integer.MAX_VALUE```<br/>
+testMethod2 with a list of 100 POJOs containing an integer value, a String with length=3 and a long value<br/>
+testMethod3 with a byte array with 512 bytes<br/>
+* Serverimplementation:<br/>
+testMethod1: discard arguments and simply returns<br/>
+testMethod2: return the first item in the list provided by client<br/>
+testMethod3: return true if argument is not null and size&gt;0, otherwise return false
 
 *Test-Case 3 results:*
 
