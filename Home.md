@@ -346,16 +346,11 @@ You need help on using SIMON? You do not know how to start? In this section you 
 If you want to download sample code, you can checkout this sub-project from SVN: http://svn.root1.de/svn/simon/trunk/samples/
 It contains a ready to use Maven SIMON sample project, containing several samples. If you don't want to use Maven, you can directly navigate to http://svn.root1.de/svn/simon/trunk/samples/src/main/java/de/root1/simon/samples/
 
-### UML
-
-* \[\[simon\_1\_2\_0\_\_classdiagram|Class diagram\]\]
-* Component diagram
-
 Outdated licenses
 -----------------
 
-* \[\[license\_root1de|root1.de Commercial License Version 1.0 (2009/06/15)\]\]
-* \[\[license\_root1de\_1.1|root1.de Commercial License Version 1.1 (2011/01/26)\]\]
+* [root1.de Commercial License Version 1.0 (2009/06/15)](https://github.com/root1-dot-de/simon/blob/master/license.txt)
+* [root1.de Commercial License Version 1.1 (2011/01/26)](https://github.com/root1-dot-de/simon/blob/master/root1-license.txt)
 
 History
 -------
